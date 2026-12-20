@@ -49,7 +49,7 @@
     "vitepress": "2.0.0-alpha.21"
   },
   "peerDependencies": {
-    "@fontsource-utils/scss": "0.2.*",
+    "@fontsource-utils/scss": "0.2.* || 0.3.*",
     "@fontsource/public-sans": "5.*",
     "@fortawesome/fontawesome-free": "7.*",
     "@fullcalendar/bootstrap5": "7.*",
